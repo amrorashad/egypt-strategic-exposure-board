@@ -242,6 +242,181 @@
         "https://manassa.news/en/news/34020",
         "https://www.imo.org/en/mediacentre/pressbriefings/pages/stop-attacking-ships-and-seafarers-imo-secretary-general.aspx"
       ]
+    },
+    {
+      "id": "2026-11-complete",
+      "month": "2026-11",
+      "period": "complete",
+      "label": "November 2026 — completed monthly assessment",
+      "as_of": "2026-12-01",
+      "published": "2026-12-01",
+      "reference_baseline": "CIQ-GEO-2026-10-14",
+      "indicators": {
+        "direct": {
+          "status": "watch",
+          "observation": "Military briefing on 5 November reported two Egyptian officers killed during the southern border anti-illegal-mining campaign. This is a concrete security exposure, not proof of interstate war or a Saudi deployment. The alleged October strike in Sudan remains unverified."
+        },
+        "gaza": {
+          "status": "fragile",
+          "observation": "Egyptian aid corridor temporarily suspended and subsequently resumed, according to November OCHA reports. Cairo hosted Egyptian, Turkish and Qatari intelligence talks on 13 November; durable implementation remains unestablished."
+        },
+        "economic": {
+          "status": "elevated",
+          "observation": "IMF staff agreement on 18 November offers conditional financing of about USD 2.3bn, not confirmed disbursement. Mina West gas production started but national gas output remains under pressure."
+        },
+        "maritime": {
+          "status": "elevated",
+          "observation": "Suez receipts improved year on year through 24 November according to SCA; Hormuz attacks and reduced traffic persisted. A possible Russian cargo vessel sinking off Egypt was reported on 30 November; cause and attribution remain unknown."
+        },
+        "diplomatic": {
+          "status": "fragile",
+          "observation": "Israeli coalition formation remained unresolved at month end despite Eisenkot's mandate and negotiations. Proposed inquiry and judicial changes are not enacted laws. Egypt's Gaza mediation remains active."
+        }
+      },
+      "numeric_metrics": {
+        "suez_revenue_nov_1_24": {
+          "value": 593,
+          "unit": "USD million; SCA reported, 1–24 November only",
+          "source_url": "https://english.ahram.org.eg/NewsContentP/1/583266/Egypt/Suez-Canal-revenues-more-than-double-to--mln-in-No.aspx"
+        }
+      },
+      "assessment_notes": {
+        "evidence_cutoff": "2026-11-30",
+        "publication_control": "Draft only; published field is schema edition metadata, not proof of deployment.",
+        "trend_vs_baseline": "Southern border operational risk is now documented; Gaza remains fragile; Suez recovery contrasts with persistent Gulf shipping disruption; energy vulnerability remains.",
+        "trend_vs_latest": "Compared with completed October, new southern border evidence, resumed Egyptian aid corridor after interruption, conditional IMF financing and new gas supply, improved Suez receipts, continued Hormuz risk and unresolved Israeli coalition. No inference of Saudi deployment.",
+        "evidence_register": [
+          {
+            "date": "2026-11-05",
+            "topic": "Southern border operation",
+            "classification": "Military announcement reported by Reuters and Ahram; deaths reported during campaign, not necessarily on announcement date; alleged October Sudan airstrike remains unverified.",
+            "source_url": "https://www.reuters.com/world/africa/two-egyptian-army-officers-killed-gold-mining-crackdown-southern-border-military-2026-11-05/"
+          },
+          {
+            "date": "2026-11-05",
+            "topic": "Border campaign corroboration",
+            "classification": "Ahram reports military briefing and planned fourth phase.",
+            "source_url": "https://english.ahram.org.eg/NewsContent/1/1237/581835/Egypt/Defence/Egypt-military-to-launch-fourth-phase-of-illegal-g.aspx"
+          },
+          {
+            "date": "2026-11-13",
+            "topic": "Gaza access",
+            "classification": "UN OCHA reports Egyptian aid corridor interruption and continuing humanitarian constraints.",
+            "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-13-november-2026"
+          },
+          {
+            "date": "2026-11-18",
+            "topic": "Gaza access",
+            "classification": "UN OCHA reports corridor resumption and medical evacuations.",
+            "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-18-november-2026"
+          },
+          {
+            "date": "2026-11-26",
+            "topic": "Gaza humanitarian conditions",
+            "classification": "UN OCHA documents ongoing humanitarian needs through 23 November.",
+            "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026"
+          },
+          {
+            "date": "2026-11-14",
+            "topic": "Cairo mediation",
+            "classification": "MENA via Ahram reports Egyptian, Turkish and Qatari intelligence chiefs meeting on 13 November; implementation not established.",
+            "source_url": "https://english.ahram.org.eg/NewsContentP/1/582448/Egypt/Cairo-hosts-Gaza-ceasefire-talks%2C-urges-increased-.aspx"
+          },
+          {
+            "date": "2026-11-18",
+            "topic": "IMF",
+            "classification": "Staff-level agreement reported; board approval and disbursement not established.",
+            "source_url": "https://www.reuters.com/world/africa/imf-reaches-agreement-with-egypt-unlock-23-billion-funds-2026-11-18/"
+          },
+          {
+            "date": "2026-11-18",
+            "topic": "IMF corroboration",
+            "classification": "Ahram independently reports staff agreement and conditional funding.",
+            "source_url": "https://english.ahram.org.eg/NewsContent/3/12/582837/Business/Economy/IMF-reaches-stafflevel-deal-on-final-Egypt-EFF%2C-RS.aspx"
+          },
+          {
+            "date": "2026-11-15",
+            "topic": "Energy",
+            "classification": "Reuters reports Shell Mina West production start; no evidence of import independence.",
+            "source_url": "https://www.reuters.com/business/energy/shell-starts-gas-production-egypts-mina-west-field-2026-11-15/"
+          },
+          {
+            "date": "2026-11-30",
+            "topic": "Energy vulnerability",
+            "classification": "Reuters reports continued gas production decline and former minister's assessment.",
+            "source_url": "https://www.reuters.com/business/energy/egypt-still-attractive-gas-investors-despite-output-slump-ex-oil-minister-says-2026-11-30/"
+          },
+          {
+            "date": "2026-11-24",
+            "topic": "Suez",
+            "classification": "SCA chairman figures reported by Ahram: USD 593m through 24 November versus USD 295m comparable 2025 period; not full month or independently audited.",
+            "source_url": "https://english.ahram.org.eg/NewsContentP/1/583266/Egypt/Suez-Canal-revenues-more-than-double-to--mln-in-No.aspx"
+          },
+          {
+            "date": "2026-11-05",
+            "topic": "Hormuz",
+            "classification": "JMIC official advisory documents continued attacks and reduced traffic.",
+            "source_url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_111_05-nov.pdf"
+          },
+          {
+            "date": "2026-11-20",
+            "topic": "Hormuz",
+            "classification": "UKMTO incident report via Reuters; Iranian mine explanation not independently established.",
+            "source_url": "https://www.reuters.com/world/middle-east/fire-reported-tanker-after-projectile-strike-off-oman-ukmto-says-2026-11-20/"
+          },
+          {
+            "date": "2026-11-30",
+            "topic": "Egypt Mediterranean maritime incident",
+            "classification": "Reuters sources report possible sinking of Russian cargo vessel and crew rescue; cause and attribution unverified.",
+            "source_url": "https://www.reuters.com/world/europe/russian-cargo-ship-possibly-sank-off-egypts-coast-three-sources-say-2026-11-30/"
+          },
+          {
+            "date": "2026-11-05",
+            "topic": "Israel consultations",
+            "classification": "Official presidency statement confirms consultations, not coalition formation.",
+            "source_url": "https://www.president.gov.il/en/president-herzog-concludes-round-of-consultations-with-knesset-factions-at-the-presidents-residence/"
+          },
+          {
+            "date": "2026-11-10",
+            "topic": "Israel political/legal agenda",
+            "classification": "Reuters reports new parliament and proposed inquiry and judicial changes; proposals not enacted laws.",
+            "source_url": "https://www.reuters.com/world/israels-parliament-sworn-eisenkot-tries-forge-government-2026-11-10/"
+          },
+          {
+            "date": "2026-11-30",
+            "topic": "Israel coalition",
+            "classification": "Reuters reports unresolved coalition negotiations and December deadline.",
+            "source_url": "https://www.reuters.com/world/middle-east/is-israels-eisenkot-close-forming-government-2026-11-30/"
+          },
+          {
+            "date": "2026-11-29",
+            "topic": "Israel coalition corroboration",
+            "classification": "AP reports unity talks ended without agreement.",
+            "source_url": "https://apnews.com/article/ab7a16233495af365228392d626d5dfb"
+          }
+        ],
+        "corrections_and_limits": "No full-month Suez receipts, confirmed IMF disbursement, Saudi deployment, attribution of Mediterranean incident, or fabricated risk scores. No claim of maritime normalization."
+      },
+      "sources": [
+        "https://www.reuters.com/world/africa/two-egyptian-army-officers-killed-gold-mining-crackdown-southern-border-military-2026-11-05/",
+        "https://english.ahram.org.eg/NewsContent/1/1237/581835/Egypt/Defence/Egypt-military-to-launch-fourth-phase-of-illegal-g.aspx",
+        "https://www.ochaopt.org/content/humanitarian-situation-report-13-november-2026",
+        "https://www.ochaopt.org/content/humanitarian-situation-report-18-november-2026",
+        "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+        "https://english.ahram.org.eg/NewsContentP/1/582448/Egypt/Cairo-hosts-Gaza-ceasefire-talks%2C-urges-increased-.aspx",
+        "https://www.reuters.com/world/africa/imf-reaches-agreement-with-egypt-unlock-23-billion-funds-2026-11-18/",
+        "https://english.ahram.org.eg/NewsContent/3/12/582837/Business/Economy/IMF-reaches-stafflevel-deal-on-final-Egypt-EFF%2C-RS.aspx",
+        "https://www.reuters.com/business/energy/shell-starts-gas-production-egypts-mina-west-field-2026-11-15/",
+        "https://www.reuters.com/business/energy/egypt-still-attractive-gas-investors-despite-output-slump-ex-oil-minister-says-2026-11-30/",
+        "https://english.ahram.org.eg/NewsContentP/1/583266/Egypt/Suez-Canal-revenues-more-than-double-to--mln-in-No.aspx",
+        "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_111_05-nov.pdf",
+        "https://www.reuters.com/world/middle-east/fire-reported-tanker-after-projectile-strike-off-oman-ukmto-says-2026-11-20/",
+        "https://www.reuters.com/world/europe/russian-cargo-ship-possibly-sank-off-egypts-coast-three-sources-say-2026-11-30/",
+        "https://www.president.gov.il/en/president-herzog-concludes-round-of-consultations-with-knesset-factions-at-the-presidents-residence/",
+        "https://www.reuters.com/world/israels-parliament-sworn-eisenkot-tries-forge-government-2026-11-10/",
+        "https://www.reuters.com/world/middle-east/is-israels-eisenkot-close-forming-government-2026-11-30/",
+        "https://apnews.com/article/ab7a16233495af365228392d626d5dfb"
+      ]
     }
   ]
 }
