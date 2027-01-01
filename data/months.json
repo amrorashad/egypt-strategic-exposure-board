@@ -242,6 +242,126 @@
         "https://manassa.news/en/news/34020",
         "https://www.imo.org/en/mediacentre/pressbriefings/pages/stop-attacking-ships-and-seafarers-imo-secretary-general.aspx"
       ]
+    },
+    {
+      "id": "2026-12-complete",
+      "month": "2026-12",
+      "period": "complete",
+      "label": "December 2026 — completed monthly assessment",
+      "as_of": "2027-01-01",
+      "published": "2027-01-01",
+      "reference_baseline": "CIQ-GEO-2026-10-14",
+      "indicators": {
+        "direct": {
+          "status": "watch",
+          "observation": "Egypt warned of escalation in eastern Sudan on 8 December; late-month reporting describes further consultations. No independently verified Egyptian deployment in this review. Egypt reiterated support for a Libyan-led settlement on 23 December."
+        },
+        "gaza": {
+          "status": "fragile",
+          "observation": "UN OCHA on 31 December reported continuing violence, access restrictions and winter shelter needs; Egypt called for unhindered aid on 8 December. Durable ceasefire implementation remains unverified."
+        },
+        "economic": {
+          "status": "elevated",
+          "observation": "Ahram reported final IMF review approval on 11 December enabling about USD 2.3 billion in drawings; direct IMF release not retrieved. Reuters reported renewed oil-price pressure on 31 December."
+        },
+        "maritime": {
+          "status": "elevated",
+          "observation": "SCA reported November receipts of USD 780 million on 3 December and gradual Maersk return on 15 December; full return is a Q1 2027 plan, not realized traffic. Hormuz disruption remains a risk; December final receipts unknown."
+        },
+        "diplomatic": {
+          "status": "fragile",
+          "observation": "Reuters and AP corroborate Gadi Eisenkot replacing Benjamin Netanyahu on 10 December following a 58–50 confidence vote. Minority government durability and policy implementation remain uncertain."
+        }
+      },
+      "numeric_metrics": {},
+      "assessment_notes": {
+        "evidence_cutoff": "2026-12-31",
+        "publication_control": "Draft only; published field is schema metadata, not deployment confirmation.",
+        "trend_vs_baseline": "Southern regional risk remains elevated; Gaza fragile; Suez recovery signals coexist with regional shipping risk; Israeli leadership changed.",
+        "trend_vs_latest_merged": "October completed edition remains latest merged; November PR 15 is open and unmerged. December does not incorporate or modify November draft.",
+        "evidence_register": [
+          {
+            "date": "2026-12-08",
+            "topic": "Sudan warning",
+            "classification": "official Egyptian position; underlying military claims attributed",
+            "source_url": "https://africa.sis.gov.eg/english/africa-today/africa-news/statement-by-fm-on-developments-in-eastern-sudan/"
+          },
+          {
+            "date": "2026-12-29",
+            "topic": "Sudan escalation",
+            "classification": "reported consultations; allegations not independently established",
+            "source_url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586987"
+          },
+          {
+            "date": "2026-12-31",
+            "topic": "Gaza",
+            "classification": "UN report covering primarily 15–28 December",
+            "source_url": "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026"
+          },
+          {
+            "date": "2026-12-08",
+            "topic": "Egypt aid diplomacy",
+            "classification": "official statement",
+            "source_url": "https://sis.gov.eg/en/media-center/news/fm-calls-for-international-pressure-to-ensure-unimpeded-aid-delivery-to-gaza/"
+          },
+          {
+            "date": "2026-12-10",
+            "topic": "Israeli government",
+            "classification": "corroborated confidence vote",
+            "source_url": "https://www.reuters.com/world/middle-east/israeli-parliament-vote-new-government-pushing-netanyahu-office-2026-12-10/"
+          },
+          {
+            "date": "2026-12-10",
+            "topic": "Israeli government",
+            "classification": "independent corroboration",
+            "source_url": "https://apnews.com/article/8058feabbbbea403437d9d1872545ffa"
+          },
+          {
+            "date": "2026-12-15",
+            "topic": "Suez",
+            "classification": "official SCA statement; future return is plan",
+            "source_url": "https://www.suezcanal.gov.eg/English/MediaCenter/News/Pages/sca14-12-2026.aspx"
+          },
+          {
+            "date": "2026-12-03",
+            "topic": "November Suez receipts",
+            "classification": "official reported historical figure",
+            "source_url": "https://www.suezcanal.gov.eg/English/MediaCenter/News/Pages/sca_3-12-2026.aspx"
+          },
+          {
+            "date": "2026-12-12",
+            "topic": "IMF",
+            "classification": "reported board approval; direct IMF release not retrieved",
+            "source_url": "https://english.ahram.org.eg/NewsContent/3/12/585693/Business/Economy/IMF-concludes-Egypt%E2%80%99s--bln-EFF-loan-programme%2C-war.aspx"
+          },
+          {
+            "date": "2026-12-31",
+            "topic": "Energy",
+            "classification": "Reuters market reporting",
+            "source_url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
+          },
+          {
+            "date": "2026-12-24",
+            "topic": "Libya",
+            "classification": "official Egyptian diplomatic position",
+            "source_url": "https://sis.gov.eg/en/media-center/news/fm-affirms-egypts-support-for-political-solution-in-libya-via-inclusive-dialogue/"
+          }
+        ],
+        "corrections_and_limits": "Direct IMF release not retrieved; some official source pages available only via indexed extracts. No final December Suez receipts, verified Egyptian deployment or numerical exposure scores. Not ready for approval pending full source recheck."
+      },
+      "sources": [
+        "https://africa.sis.gov.eg/english/africa-today/africa-news/statement-by-fm-on-developments-in-eastern-sudan/",
+        "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586987",
+        "https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026",
+        "https://sis.gov.eg/en/media-center/news/fm-calls-for-international-pressure-to-ensure-unimpeded-aid-delivery-to-gaza/",
+        "https://www.reuters.com/world/middle-east/israeli-parliament-vote-new-government-pushing-netanyahu-office-2026-12-10/",
+        "https://apnews.com/article/8058feabbbbea403437d9d1872545ffa",
+        "https://www.suezcanal.gov.eg/English/MediaCenter/News/Pages/sca14-12-2026.aspx",
+        "https://www.suezcanal.gov.eg/English/MediaCenter/News/Pages/sca_3-12-2026.aspx",
+        "https://english.ahram.org.eg/NewsContent/3/12/585693/Business/Economy/IMF-concludes-Egypt%E2%80%99s--bln-EFF-loan-programme%2C-war.aspx",
+        "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+        "https://sis.gov.eg/en/media-center/news/fm-affirms-egypts-support-for-political-solution-in-libya-via-inclusive-dialogue/"
+      ]
     }
   ]
 }
